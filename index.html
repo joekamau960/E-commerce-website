@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARADISE ONLINE SHOP</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            background-color: #2e3b4e;
+            padding: 15px;
+            color: white;
+            align-items: center;
+        }
+        .navbar .nav-links {
+            display: flex;
+            list-style-type: none;
+        }
+        .navbar .nav-links li {
+            margin-right: 20px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+        }
+        .navbar .nav-links li i {
+            margin-right: 8px;
+        }
+        .navbar .nav-links li:hover {
+            text-decoration: underline;
+        }
+        .navbar .search-container {
+            display: flex;
+            align-items: center;
+        }
+        .navbar input[type="text"] {
+            padding: 7px;
+            margin-left: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+        .navbar .search-container i {
+            font-size: 20px;
+            cursor: pointer;
+            color: white;
+        }
+        .hero {
+            text-align: center;
+            padding: 50px 0;
+            background-color: #ff5722;
+            color: white;
+        }
+        .hero h1 {
+            font-size: 40px;
+        }
+        .hero p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+        .product-list {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 20px;
+            padding: 30px;
+        }
+        .product-card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .product-card:hover {
+            transform: scale(1.05);
+        }
+        .product-card h2 {
+            font-size: 20px;
+            color: #333;
+        }
+        .product-card p {
+            font-size: 14px;
+            color: #777;
+        }
+        .product-card .price {
+            font-size: 18px;
+            color: #ff5722;
+            margin: 10px 0;
+        }
+        .product-card .add-to-cart-btn {
+            background-color: #ff5722;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .product-card .add-to-cart-btn:hover {
+            background-color: #e64a19;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #2e3b4e;
+            color: white;
+        }
+        .message-icon {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #ff5722;
+            color: white;
+            padding: 10px;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+        .message-icon i {
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="nav-links">
+            <li><i class="fas fa-home"></i>HOME</li>
+            <li><i class="fas fa-cogs"></i>PRODUCTS</li>
+            <li><i class="fas fa-shopping-cart"></i>CART</li>
+            <li><i class="fas fa-user"></i>PROFILE</li>
+        </div>
+        <h2 style="text-align: center; flex-grow: 1; font-size: 20px; text-transform: uppercase;">PARADISE ONLINE SHOP</h2>
+        <div class="search-container">
+            <input type="text" placeholder="Search for products...">
+            <i class="fas fa-search"></i>
+        </div>
+    </div>
+
+    <div class="hero">
+        <h1>Welcome to Paradise Online Shop</h1>
+        <p>Your ultimate destination for affordable and quality products.</p>
+    </div>
+
+    <div class="product-list">
+        <div class="product-card">
+            <h2>Smartphone 11 Pro</h2>
+            <p>Features a 6.5-inch AMOLED screen with a 48MP camera and 128GB storage.</p>
+            <p class="price">KSh 23,000</p>
+            <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <h2>Smartwatch Ultra</h2>
+            <p>Advanced health tracking, sleep monitoring, and 7-day battery life.</p>
+            <p class="price">KSh 9,500</p>
+            <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <h2>Bluetooth Headset 5000</h2>
+            <p>Noise-cancelling, 30 hours of battery life, and wireless connectivity.</p>
+            <p class="price">KSh 4,200</p>
+            <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <h2>Portable Power Bank</h2>
+            <p>10,000mAh, dual USB ports, and ultra-fast charging capabilities.</p>
+            <p class="price">KSh 1,800</p>
+            <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <h2>Ear Pods Pro</h2>
+            <p>Wireless, noise-cancelling, 24 hours of battery life with a sleek design.</p>
+            <p class="price">KSh 8,500</p>
+            <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <h2>Tablet 10" HD</h2>
+            <p>10-inch display, 64GB storage, perfect for entertainment and productivity.</p>
+            <p class="price">KSh 12,000</p>
+            <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <h2>Ice Watch Series 3</h2>
+            <p>Durable, waterproof, and stylish design suitable for everyday use.</p>
+            <p class="price">KSh 5,000</p>
+            <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <h2>Wireless Headphones</h2>
+            <p>Noise-canceling, comfortable fit</p>
+            <p class="price">KSh 6,999</p>
+            <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <h2>Smartphone</h2>
+            <p>High resolution, long battery life</p>
+            <p class="price">KSh 18,999</p>
+            <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <h2>Laptop</h2>
+            <p>15-inch, 8GB RAM, 256GB SSD</p>
+            <p class="price">KSh 49,999</p>
+            <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <h2>Smart Watch</h2>
+            <p>Heart rate monitor, GPS</p>
+            <p class="price">KSh 7,500</p>
+            <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <h2>Bluetooth Speaker</h2>
+            <p>Portable, high-quality sound</p>
+            <p class="price">KSh 3,200</p>
+            <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <h2>Camera</h2>
+            <p>24MP, 4K video capture</p>
+            <p class="price">KSh 15,000</p>
+            <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <h2>Power Bank</h2>
+            <p>20,000mAh, quick charge</p>
+            <p class="price">KSh 3,500</p>
+            <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="message-icon">
+        <i class="fas fa-comments"></i>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2024 PARADISE ONLINE SHOP. All rights reserved.</p>
+        <p><strong>Return Policy</strong>: 30-day money-back guarantee.</p>
+        <p><strong>Contact Us</strong>: support@paradiseonlineshop99.com | +254 (123) 456-7890</p>
+        <p>Follow us on social media: Facebook @paradise online shop | Twitter @paradise shop | Instagram @_paradise_online_shop_</p>
+    </div>
+   <footer>
+        <p>&copy; 2025. All Rights Reserved. @JoeDevs</p>
+    </footer>
+
+</body>
+</html>
